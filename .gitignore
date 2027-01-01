@@ -1,0 +1,6 @@
+.streamlit/secrets.toml
+*.sqlite*
+*.parquet
+private_*
+__pycache__/
+.env
