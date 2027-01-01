@@ -1,0 +1,8 @@
+[server]
+enableStaticServing = false
+
+[client]
+showErrorDetails = "none"
+
+[browser]
+gatherUsageStats = false
