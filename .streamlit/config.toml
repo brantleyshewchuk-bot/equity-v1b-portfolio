@@ -6,3 +6,11 @@ showErrorDetails = "none"
 
 [browser]
 gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#38d6a1"
+backgroundColor = "#0c131f"
+secondaryBackgroundColor = "#151f2e"
+textColor = "#e3ebf5"
+font = "sans serif"
